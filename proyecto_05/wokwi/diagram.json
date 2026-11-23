@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-buzzer",
+   "id": "bz1",
+   "top": -140.0,
+   "left": 210.0,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "uno:8",
+   "bz1:2",
+   "orange",
+   [
+    "v-34.0",
+    "h74.0",
+    "v-31.0"
+   ]
+  ],
+  [
+   "bz1:1",
+   "uno:GND.1",
+   "black",
+   [
+    "v16.0",
+    "h-121.5",
+    "v49.0"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

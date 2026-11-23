@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r1",
+   "top": -94.92,
+   "left": 120.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led1",
+   "top": -175.82,
+   "left": 125.0,
+   "attrs": {
+    "color": "red"
+   }
+  },
+  {
+   "type": "wokwi-buzzer",
+   "id": "bz1",
+   "top": -150.0,
+   "left": 185.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-pir-motion-sensor",
+   "id": "pir1",
+   "top": -150.0,
+   "left": 270.0,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "uno:13",
+   "r1:2",
+   "orange",
+   [
+    "v-29.0",
+    "h25.0",
+    "v-40.02"
+   ]
+  ],
+  [
+   "r1:1",
+   "led1:A",
+   "orange",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "led1:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-9.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "uno:8",
+   "bz1:2",
+   "purple",
+   [
+    "v-49.0",
+    "h49.0",
+    "v-26.0"
+   ]
+  ],
+  [
+   "bz1:1",
+   "uno:GND.1",
+   "black",
+   [
+    "h-34.0",
+    "v-149.0",
+    "h-62.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "pir1:OUT",
+   "uno:2",
+   "green",
+   [
+    "v28.0",
+    "h-79.42",
+    "v39.0"
+   ]
+  ],
+  [
+   "pir1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v10.0",
+    "h-46.18",
+    "v-127.0",
+    "h135.0",
+    "v425.0",
+    "h-235.0",
+    "v-58.5"
+   ]
+  ],
+  [
+   "pir1:GND",
+   "uno:GND.3",
+   "black",
+   [
+    "v10.0",
+    "h49.36",
+    "v283.0",
+    "h-196.0",
+    "v-43.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

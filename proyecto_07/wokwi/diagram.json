@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-dht22",
+   "id": "dht1",
+   "top": -150.0,
+   "left": 212.0,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "dht1:SDA",
+   "uno:2",
+   "green",
+   [
+    "v44.1"
+   ]
+  ],
+  [
+   "dht1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v20.1",
+    "h-252.0",
+    "v245.0",
+    "h185.0",
+    "v-38.5"
+   ]
+  ],
+  [
+   "dht1:GND",
+   "uno:GND.3",
+   "black",
+   [
+    "v20.1",
+    "h44.2",
+    "v265.0",
+    "h-121.0",
+    "v-58.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

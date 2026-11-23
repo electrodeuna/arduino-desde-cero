@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "@electrodeuna",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": -46, "left": 150, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": -110, "left": 230, "attrs": { "color": "red", "flip": "1" } }
+  ],
+  "connections": [
+    [ "uno:13", "r1:1", "orange", [ "v-49.35", "h25" ] ],
+    [ "r1:2", "led1:A", "orange", [ "h36.2", "v-27.65" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "h25", "v-72", "h-164.5", "v149" ] ]
+  ],
+  "dependencies": {}
+}

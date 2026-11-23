@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-lcd1602",
+   "id": "lcd1",
+   "top": -190.0,
+   "left": 40.0,
+   "attrs": {
+    "pins": "i2c"
+   }
+  },
+  {
+   "type": "wokwi-dht22",
+   "id": "dht1",
+   "top": 40.0,
+   "left": 300.0,
+   "attrs": {},
+   "rotate": 180
+  }
+ ],
+ "connections": [
+  [
+   "lcd1:SCL",
+   "uno:A5.2",
+   "purple",
+   [
+    "h-10.0",
+    "v104.5",
+    "h53.0",
+    "v34.0"
+   ]
+  ],
+  [
+   "lcd1:SDA",
+   "uno:A4.2",
+   "blue",
+   [
+    "h-20.0",
+    "v104.0",
+    "h73.0",
+    "v44.0"
+   ]
+  ],
+  [
+   "lcd1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "h-59.0",
+    "v363.5",
+    "h175.0",
+    "v-23.5"
+   ]
+  ],
+  [
+   "lcd1:GND",
+   "uno:GND.2",
+   "black",
+   [
+    "h-69.0",
+    "v386.0",
+    "h194.5",
+    "v-36.5"
+   ]
+  ],
+  [
+   "dht1:SDA",
+   "uno:2",
+   "green",
+   [
+    "v-61.8",
+    "h-96.1",
+    "v29.0"
+   ]
+  ],
+  [
+   "dht1:GND",
+   "uno:GND.3",
+   "black",
+   [
+    "v-11.8",
+    "h-23.3",
+    "v192.0",
+    "h-111.0",
+    "v-30.5"
+   ]
+  ],
+  [
+   "dht1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v-21.8",
+    "h22.9",
+    "v225.0",
+    "h-205.0",
+    "v-53.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

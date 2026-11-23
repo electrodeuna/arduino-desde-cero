@@ -1,0 +1,161 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r1",
+   "top": -94.92,
+   "left": 150.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led1",
+   "top": -175.82,
+   "left": 155.0,
+   "attrs": {
+    "color": "red"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r2",
+   "top": -94.92,
+   "left": 210.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led2",
+   "top": -175.82,
+   "left": 215.0,
+   "attrs": {
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r3",
+   "top": -94.92,
+   "left": 270.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led3",
+   "top": -175.82,
+   "left": 275.0,
+   "attrs": {
+    "color": "limegreen"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "uno:12",
+   "r1:2",
+   "red",
+   [
+    "v-49.0",
+    "h45.5",
+    "v-20.02"
+   ]
+  ],
+  [
+   "r1:1",
+   "led1:A",
+   "red",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "uno:11",
+   "r2:2",
+   "gold",
+   [
+    "v-39.0",
+    "h96.0",
+    "v-30.02"
+   ]
+  ],
+  [
+   "r2:1",
+   "led2:A",
+   "gold",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "uno:10",
+   "r3:2",
+   "green",
+   [
+    "v-29.0",
+    "h146.5",
+    "v-40.02"
+   ]
+  ],
+  [
+   "r3:1",
+   "led3:A",
+   "green",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "led1:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-39.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "led2:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-99.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "led3:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-159.5",
+    "v224.0"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

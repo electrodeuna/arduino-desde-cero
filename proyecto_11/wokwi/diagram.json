@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "sv1",
+   "top": -210.0,
+   "left": 0.0,
+   "attrs": {},
+   "rotate": 270
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "pot1",
+   "top": 290.0,
+   "left": 171.4,
+   "attrs": {},
+   "rotate": 180
+  }
+ ],
+ "connections": [
+  [
+   "sv1:PWM",
+   "uno:9",
+   "orange",
+   [
+    "v40.2",
+    "h68.7",
+    "v34.0"
+   ]
+  ],
+  [
+   "sv1:V+",
+   "uno:5V",
+   "red",
+   [
+    "v30.2",
+    "h-104.8",
+    "v250.0",
+    "h180.0",
+    "v-23.5"
+   ]
+  ],
+  [
+   "sv1:GND",
+   "uno:GND.2",
+   "black",
+   [
+    "v20.2",
+    "h-110.3",
+    "v270.0",
+    "h204.5",
+    "v-33.5"
+   ]
+  ],
+  [
+   "pot1:SIG",
+   "uno:A0",
+   "green",
+   [
+    "v-105.6"
+   ]
+  ],
+  [
+   "pot1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v-35.1",
+    "h-38.0",
+    "v-70.5"
+   ]
+  ],
+  [
+   "pot1:GND",
+   "uno:GND.2",
+   "black",
+   [
+    "v-50.1",
+    "h-48.5",
+    "v-55.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

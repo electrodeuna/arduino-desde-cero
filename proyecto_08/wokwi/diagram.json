@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-hc-sr04",
+   "id": "us1",
+   "top": -150.0,
+   "left": 62.2,
+   "attrs": {}
+  }
+ ],
+ "connections": [
+  [
+   "us1:TRIG",
+   "uno:9",
+   "orange",
+   [
+    "v25.5",
+    "h19.5",
+    "v39.0"
+   ]
+  ],
+  [
+   "us1:ECHO",
+   "uno:10",
+   "blue",
+   [
+    "v64.5"
+   ]
+  ],
+  [
+   "us1:GND",
+   "uno:GND.3",
+   "black",
+   [
+    "v15.5",
+    "h136.5",
+    "v290.0",
+    "h-121.0",
+    "v-58.5"
+   ]
+  ],
+  [
+   "us1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v15.5",
+    "h-158.5",
+    "v270.0",
+    "h185.0",
+    "v-38.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

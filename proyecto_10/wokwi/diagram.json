@@ -1,0 +1,149 @@
+{
+ "version": 1,
+ "author": "@electrodeuna",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-arduino-uno",
+   "id": "uno",
+   "top": 0.0,
+   "left": 0.0,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r1",
+   "top": -94.92,
+   "left": 150.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led1",
+   "top": -175.82,
+   "left": 155.0,
+   "attrs": {
+    "color": "red"
+   }
+  },
+  {
+   "type": "wokwi-resistor",
+   "id": "r2",
+   "top": -94.92,
+   "left": 210.45,
+   "attrs": {
+    "value": "220"
+   },
+   "rotate": 90
+  },
+  {
+   "type": "wokwi-led",
+   "id": "led2",
+   "top": -175.82,
+   "left": 215.0,
+   "attrs": {
+    "color": "limegreen"
+   }
+  },
+  {
+   "type": "wokwi-potentiometer",
+   "id": "pot1",
+   "top": 250.0,
+   "left": 171.4,
+   "attrs": {},
+   "rotate": 180
+  }
+ ],
+ "connections": [
+  [
+   "uno:12",
+   "r1:2",
+   "red",
+   [
+    "v-44.0",
+    "h45.5",
+    "v-25.02"
+   ]
+  ],
+  [
+   "r1:1",
+   "led1:A",
+   "red",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "uno:11",
+   "r2:2",
+   "green",
+   [
+    "v-31.0",
+    "h96.0",
+    "v-38.02"
+   ]
+  ],
+  [
+   "r2:1",
+   "led2:A",
+   "green",
+   [
+    "v-15.0"
+   ]
+  ],
+  [
+   "led1:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-39.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "led2:C",
+   "uno:GND.1",
+   "black",
+   [
+    "h-15.0",
+    "v-81.18",
+    "h-99.5",
+    "v224.0"
+   ]
+  ],
+  [
+   "pot1:SIG",
+   "uno:A0",
+   "green",
+   [
+    "v-65.6"
+   ]
+  ],
+  [
+   "pot1:VCC",
+   "uno:5V",
+   "red",
+   [
+    "v-12.1",
+    "h-38.0",
+    "v-53.5"
+   ]
+  ],
+  [
+   "pot1:GND",
+   "uno:GND.3",
+   "black",
+   [
+    "v-25.1",
+    "h-39.0",
+    "v-40.5"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}
